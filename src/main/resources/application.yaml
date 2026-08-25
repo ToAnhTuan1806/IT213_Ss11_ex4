@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: ex4
+
+langfuse:
+  host: ${LANGFUSE_HOST:http://localhost:3000}
+  public-key: ${LANGFUSE_PUBLIC_KEY:pk-lf-default}
+  secret-key: ${LANGFUSE_SECRET_KEY:sk-lf-default}
+  cache:
+    ttl-seconds: 60
+    max-size: 1000
+
+logging:
+  level:
+    com.example.ex4: INFO
+    com.langfuse: WARN
